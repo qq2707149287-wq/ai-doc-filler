@@ -1,0 +1,46 @@
+{
+  "skill_name": "SKILL_NAME_HERE",
+  "description_under_test": "当前 Skill 的 description 字段内容",
+  "test_queries": {
+    "should_trigger": [
+      "[TODO: 生成 10 个应该触发此 Skill 的用户查询]",
+      "示例：生成一个登录页面",
+      "示例：帮我做一个仪表板",
+      "示例：创建一个简单的界面",
+      "示例：设计一个注册表单",
+      "示例：生成一个数据展示页",
+      "示例：做一个落地页原型",
+      "示例：帮我设计一个产品页面",
+      "示例：创建一个用户资料页",
+      "示例：生成一个搜索结果页",
+      "示例：设计一个设置页面"
+    ],
+    "should_not_trigger": [
+      "[TODO: 生成 10 个不应该触发此 Skill 的用户查询]",
+      "示例：读取这个 HTML 文件",
+      "示例：分析页面性能",
+      "示例：部署网站到服务器",
+      "示例：修复这个 CSS bug",
+      "示例：优化页面加载速度",
+      "示例：提取页面中的数据",
+      "示例：转换 HTML 为 PDF",
+      "示例：压缩图片资源",
+      "示例：配置 Nginx 服务器",
+      "示例：设置域名解析"
+    ]
+  },
+  "test_results": {
+    "should_trigger_success": 0,
+    "should_trigger_total": 10,
+    "should_not_trigger_success": 0,
+    "should_not_trigger_total": 10,
+    "accuracy": 0.0,
+    "false_positives": [],
+    "false_negatives": []
+  },
+  "metadata": {
+    "created_by": "9020-meta-skill-evaluator",
+    "test_type": "trigger_optimization",
+    "notes": "用于测试 Skill description 的触发准确性"
+  }
+}

@@ -1,0 +1,16 @@
+{
+    "name": "ui-prototypes",
+    "version": "1.0.0",
+    "description": "Tailwind CSS Standalone CLI Build for UI Prototypes",
+    "main": "index.js",
+    "scripts": {
+        "dev": "tailwindcss -i ../../4010-ui-prototyper/assets/input.css -o ../../4010-ui-prototyper/assets/css/style.css --watch",
+        "build": "tailwindcss -i ../../4010-ui-prototyper/assets/input.css -o ../../4010-ui-prototyper/assets/css/style.css --minify"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "tailwindcss": "^3.4.1"
+    }
+}

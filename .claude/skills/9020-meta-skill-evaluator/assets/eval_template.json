@@ -1,0 +1,24 @@
+{
+  "skill_name": "SKILL_NAME_HERE",
+  "version": "1.0",
+  "test_cases": [
+    {
+      "id": "test_01",
+      "prompt": "[TODO: 编写真实的用户请求]",
+      "expected_triggers": true,
+      "assertions": [
+        {
+          "type": "contains",
+          "value": "[TODO: 期望包含的关键字]",
+          "description": "描述这个断言验证什么"
+        }
+      ],
+      "notes": "测试用例说明"
+    }
+  ],
+  "metadata": {
+    "created_by": "9020-meta-skill-evaluator",
+    "created_at": "TIMESTAMP",
+    "description": "评估文件描述"
+  }
+}
